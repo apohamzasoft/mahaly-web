@@ -745,7 +745,7 @@ function demo(){const D=[['محمد علي','01012345678','Oppo A57','شاشة �
 /* ===== شبكة المحل: مستخدمين + أكتر من جهاز ===== */
 const HP=window.__HP||8080;const COLS=['jobs','buys','parts','compat','cash','acc','accS','dev','devS'],LOCALSET=['theme','logoSz'];
 let NET=null;try{NET=JSON.parse(localStorage.getItem('net'))}catch(e){}
-if(location.protocol.startsWith('http')&&!window.__PC&&!(NET&&NET.mode==='web'))NET={mode:'web',base:location.origin,since:0,token:''};
+/*WEBSHIM: static hosting, no sync server - standalone mode*/
 let NBASE={};try{NBASE=JSON.parse(localStorage.getItem('netbase'))||{}}catch(e){}
 const SY={busy:false,ok:true,t:0,rp:false};
 const netSave=()=>{localStorage.setItem('net',JSON.stringify(NET));localStorage.setItem('netbase',JSON.stringify(NBASE))};
